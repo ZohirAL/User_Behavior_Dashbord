@@ -1,6 +1,6 @@
 import { Routes, Route, Link, NavLink } from "react-router-dom";
 import Home from "./Home";
-import SerachThroughDataset from "./SearchThroughDataset";
+import SearchThroughDataset from "./SearchThroughDataset";
 
 export default function Navbar() {
   return (
@@ -18,7 +18,7 @@ export default function Navbar() {
       <hr />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/search" element={<SerachThroughDataset />} />
+        <Route path="/search" element={<SearchThroughDataset />} />
       </Routes>
     </>
   );
