@@ -11,17 +11,19 @@ const cards = [
 
 export default function StatCards({ rows }) {
   return (
-    <div className="StatCards">
+    <div className="row my-4">
       {cards.map((card) => {
         const values = rows.map((row) => Number(row[card.key]));
         return (
+          <div className="col-3" key={card.key}>
           <StatCard
-            key={card.key}
+            
             title={card.title}
             unit={card.unit}
             average={Math.round (average(values))}
             median={median(values)}
           />
+          </div>
         );
       })}
     </div>

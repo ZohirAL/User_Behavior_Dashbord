@@ -6,9 +6,9 @@ import StatCards from "./StatCards";
 
 const fieldsMap = {
   model: "Device Model",
-  "operating system": "Operating System",
+  "operatingSystem": "Operating System",
   gender: "Gender",
-  "behavior class": "User Behavior Class",
+  "behaviorclass": "User Behavior Class",
 };
 
 export default function SerachThroughDataset() {
@@ -52,7 +52,7 @@ export default function SerachThroughDataset() {
       <p>
         {filteredRows.length === 0
           ? "No Records To Display"
-          : `Displaying ${filteredRows.length} Records`}
+          : `Displaying ${filteredRows.length} records`}
       </p>
       <StatCards rows={filteredRows} />
       <ResultTable rows={filteredRows} />

@@ -1,12 +1,8 @@
 export default function Home() {
   return (
-    <main className="Home--page">
-      {/*<nav className="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">*/}
-      {/* <p> tag is a placeholder, You'll need to change the tag/component type later*/}
+    <main className="container py-4">
       <div className="decription_text">
-        {/*<h1 className="navbar-brand ms-4 nav-link">User Behavior Data</h1>*/}
-
-        <h1 className="Home--title">User Behavior Dataset</h1>
+        <h1 className="text-center">User Behavior Dataset</h1>
         <p>
           This dataset provides a comprehensive analysis of mobile device usage
           patterns and user behavior classification. It contains 700 samples of
@@ -15,8 +11,8 @@ export default function Home() {
           one of five user behavior classes, ranging from light to extreme
           usage, allowing for insightful analysis and modeling.
         </p>
-        <h1 className="Home--keyFeatures">Key Features:</h1>
-        <ul className="Home--listofFeatures">
+        <h2>Key Features:</h2>
+        <ul>
           <li> User ID: Unique identifier for each user.</li>
           <li>Device Model: Model of the user&apos;s smartphone.</li>
           <li>Operating System: The OS of the device (iOS or Android).</li>

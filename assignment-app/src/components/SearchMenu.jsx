@@ -11,14 +11,15 @@ export default function SearchMenu({ onSearch, initialSearch }) {
   }
 
   return (
-    <div className="SearchMenu" onSubmit={handleSubmit}>
+    <div className="row my-4" >
+    <form className="col-5" onSubmit={handleSubmit}>
       <div className="mb-4">
         <label htmlFor="field" className="form-label">
           Select data point to filter search by
         </label>
         <select
           id="field"
-          className="form-select SearchMenu--select"
+          className="form-select w-50"
           value={field}
           onChange={(e) => setField(e.target.value)}
         >
@@ -41,6 +42,7 @@ export default function SearchMenu({ onSearch, initialSearch }) {
       >
         Search
       </button>
+      </form>
     </div>
   );
 }

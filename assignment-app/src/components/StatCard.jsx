@@ -2,13 +2,13 @@ import PropTypes from "prop-types";
 
 export default function StatCard({ title, average, median, unit }) {
   return (
-    <div className="StatCard card p-3 h-100">
+    <div className="card p-3 h-100 text center">
       <h2 className="h5">{title}</h2>
       <p>
-        Average- {average} {unit}
+        Average- {average.toLocaleString("en-US")} {unit}
       </p>
       <p className="mb-0">
-        Median- {median} {unit}
+        Median- {median.toLocaleString("en-US")} {unit}
       </p>
     </div>
   );
