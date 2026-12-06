@@ -1,0 +1,67 @@
+.Home--page{
+    width: 100%;
+    margin-left: 200px;
+    margin-right: 90px;
+    
+}
+.Navbar--homePage{
+    background-color: #212529;
+    padding: 20px;
+    display: flex;
+    gap: 16px;
+}
+
+.Navbar--homePage a {
+    color: white;
+    text-decoration: none;
+}
+.Navbar--homePage a:hover {
+    text-decoration: underline;
+}
+
+.Home--page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    background-color: white;
+}
+
+.Home--title {
+    text-align: center;   
+}
+
+.decription_text{
+    color: black;
+    text-align: justify;
+}
+
+.SearchMenu {
+    max-width: 420px;
+    margin: 25px 0 15px;
+}
+
+.SearchMenu--select {
+    max-width: 250px;
+}
+
+.StatCards  {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 48px;
+    margin: 32px 0;
+    border-radius: 0%;
+    border-color: black;
+    text-align: center;
+}
+
+table thead th {
+    position: sticky;
+    top: 0;
+    background-color: #212529;
+    color: white;
+    vertical-align: middle;
+}
+
+table tbody tr:hover > * {
+    background-color: #e9ecef;
+}
